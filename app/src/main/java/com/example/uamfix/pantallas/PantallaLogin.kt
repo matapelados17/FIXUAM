@@ -203,7 +203,7 @@ fun PantallaLogin(alIniciarSesion: (RolUsuario) -> Unit) {
                             Button(
                                 onClick = {
                                     if (correo.isBlank() || contrasena.isBlank()) {
-                                        mensajeError = "Llená todos los campos, perro"
+                                        mensajeError = "Llená todos los campos"
                                     } else {
                                         mensajeError = ""
                                         // TRUCAZO: Agarramos lo que está antes del @ para usarlo de nombre
